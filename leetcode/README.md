@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**63** problems solved — 22 Easy · 39 Medium · 2 Hard
+**64** problems solved — 22 Easy · 40 Medium · 2 Hard
 
 ## Contents
 
@@ -43,6 +43,7 @@
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm |
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | Array, Binary Search |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium | Array, Math, Two Pointers |
+| 0198 | [House Robber](0198-house-robber/README.md) | Medium | Array, Dynamic Programming |
 | 0206 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy | Linked List, Recursion |
 | 0219 | [Contains Duplicate II](0219-contains-duplicate-ii/README.md) | Easy | Array, Hash Table, Sliding Window |
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm |
@@ -107,7 +108,7 @@
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Array, Greedy |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Array, Simulation |
 
-### Medium (39)
+### Medium (40)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -126,6 +127,7 @@
 | 0134 | [Gas Station](0134-gas-station/README.md) | Array, Greedy |
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Array, Binary Search |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Array, Math, Two Pointers |
+| 0198 | [House Robber](0198-house-robber/README.md) | Array, Dynamic Programming |
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Array, Prefix Sum |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
@@ -161,7 +163,7 @@
 ## By Topic
 
 <details>
-<summary>Array (46)</summary>
+<summary>Array (47)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -187,6 +189,7 @@
 | 0135 | [Candy](0135-candy/README.md) | Hard |
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium |
+| 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0219 | [Contains Duplicate II](0219-contains-duplicate-ii/README.md) | Easy |
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium |
@@ -320,7 +323,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (17)</summary>
+<summary>Dynamic Programming (18)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -331,6 +334,7 @@
 | 0115 | [Distinct Subsequences](0115-distinct-subsequences/README.md) | Hard |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
+| 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
@@ -678,7 +682,7 @@
 ## By Language
 
 <details>
-<summary>python (63)</summary>
+<summary>python (64)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -711,6 +715,7 @@
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy |
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium |
+| 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0206 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy |
 | 0219 | [Contains Duplicate II](0219-contains-duplicate-ii/README.md) | Easy |
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium |
@@ -752,6 +757,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-11-23 |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | 2026-11-17 |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | 2026-11-16 |
 | 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy | 2026-11-15 |
@@ -766,4 +772,3 @@
 | 0035 | [Search Insert Position](0035-search-insert-position/README.md) | Easy | 2026-11-10 |
 | 0704 | [Binary Search](0704-binary-search/README.md) | Easy | 2026-11-10 |
 | 0219 | [Contains Duplicate II](0219-contains-duplicate-ii/README.md) | Easy | 2026-11-09 |
-| 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | 2026-11-09 |
