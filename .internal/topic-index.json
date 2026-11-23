@@ -157,7 +157,8 @@
     "leetcode/0516-longest-palindromic-subsequence",
     "leetcode/0121-best-time-to-buy-and-sell-stock",
     "leetcode/0300-longest-increasing-subsequence",
-    "leetcode/0198-house-robber"
+    "leetcode/0198-house-robber",
+    "leetcode/1137-n-th-tribonacci-number"
   ],
   "Breadth-First Search": [
     "leetcode/0322-coin-change"
@@ -227,13 +228,15 @@
     "leetcode/0062-unique-paths",
     "leetcode/0070-climbing-stairs",
     "leetcode/0189-rotate-array",
-    "leetcode/0069-sqrtx"
+    "leetcode/0069-sqrtx",
+    "leetcode/1137-n-th-tribonacci-number"
   ],
   "Combinatorics": [
     "leetcode/0062-unique-paths"
   ],
   "Memoization": [
-    "leetcode/0070-climbing-stairs"
+    "leetcode/0070-climbing-stairs",
+    "leetcode/1137-n-th-tribonacci-number"
   ],
   "Longest Common Subsequence": [
     "leetcode/1143-longest-common-subsequence",

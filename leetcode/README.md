@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**64** problems solved — 22 Easy · 40 Medium · 2 Hard
+**65** problems solved — 23 Easy · 40 Medium · 2 Hard
 
 ## Contents
 
@@ -70,6 +70,7 @@
 | 1011 | [Capacity To Ship Packages Within D Days](1011-capacity-to-ship-packages-within-d-days/README.md) | Medium | Array, Binary Search |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium | Array, Greedy, Sorting, Hungarian Algorithm, Successive Shortest Path Algorithm |
 | 1035 | [Uncrossed Lines](1035-uncrossed-lines/README.md) | Medium | Array, Dynamic Programming, Longest Common Subsequence |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | Math, Dynamic Programming, Memoization |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium | Array, Hash Table, Greedy, Sorting, Heap (Priority Queue) |
 | 1529 | [Minimum Suffix Flips](1529-minimum-suffix-flips/README.md) | Medium | String, Greedy |
@@ -81,7 +82,7 @@
 
 ## By Difficulty
 
-### Easy (22)
+### Easy (23)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -106,6 +107,7 @@
 | 0704 | [Binary Search](0704-binary-search/README.md) | Array, Binary Search |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Array, Dynamic Programming |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Array, Greedy |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Array, Simulation |
 
 ### Medium (40)
@@ -323,7 +325,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (18)</summary>
+<summary>Dynamic Programming (19)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -343,6 +345,7 @@
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 1035 | [Uncrossed Lines](1035-uncrossed-lines/README.md) | Medium |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
 | 3665 | [Twisted Mirror Path Count](3665-twisted-mirror-path-count/README.md) | Medium |
 
@@ -470,7 +473,7 @@
 </details>
 
 <details>
-<summary>Math (4)</summary>
+<summary>Math (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -478,6 +481,7 @@
 | 0069 | [Sqrt(x)](0069-sqrtx/README.md) | Easy |
 | 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 
 </details>
 
@@ -494,11 +498,12 @@
 </details>
 
 <details>
-<summary>Memoization (1)</summary>
+<summary>Memoization (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 
 </details>
 
@@ -682,7 +687,7 @@
 ## By Language
 
 <details>
-<summary>python (64)</summary>
+<summary>python (65)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -742,6 +747,7 @@
 | 1011 | [Capacity To Ship Packages Within D Days](1011-capacity-to-ship-packages-within-d-days/README.md) | Medium |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1035 | [Uncrossed Lines](1035-uncrossed-lines/README.md) | Medium |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium |
 | 1529 | [Minimum Suffix Flips](1529-minimum-suffix-flips/README.md) | Medium |
@@ -757,6 +763,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-11-23 |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-11-23 |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | 2026-11-17 |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | 2026-11-16 |
@@ -771,4 +778,3 @@
 | 0374 | [Guess Number Higher or Lower](0374-guess-number-higher-or-lower/README.md) | Easy | 2026-11-11 |
 | 0035 | [Search Insert Position](0035-search-insert-position/README.md) | Easy | 2026-11-10 |
 | 0704 | [Binary Search](0704-binary-search/README.md) | Easy | 2026-11-10 |
-| 0219 | [Contains Duplicate II](0219-contains-duplicate-ii/README.md) | Easy | 2026-11-09 |
