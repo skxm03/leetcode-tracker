@@ -958,5 +958,19 @@
     ],
     "language": "python",
     "acceptedAt": "2026-12-01T18:43:00.459Z"
+  },
+  {
+    "folderId": "leetcode/1091-shortest-path-in-binary-matrix",
+    "frontendId": "1091",
+    "title": "Shortest Path in Binary Matrix",
+    "slug": "shortest-path-in-binary-matrix",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Breadth-First Search",
+      "Matrix"
+    ],
+    "language": "python",
+    "acceptedAt": "2026-12-01T18:54:57.034Z"
   }
 ]

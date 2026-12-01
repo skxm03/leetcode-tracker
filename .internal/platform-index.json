@@ -67,6 +67,7 @@
     "leetcode/1137-n-th-tribonacci-number",
     "leetcode/0200-number-of-islands",
     "leetcode/0733-flood-fill",
-    "leetcode/0994-rotting-oranges"
+    "leetcode/0994-rotting-oranges",
+    "leetcode/1091-shortest-path-in-binary-matrix"
   ]
 }
