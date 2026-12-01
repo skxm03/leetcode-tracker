@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "733",
+  "frontendId": "733",
+  "title": "Flood Fill",
+  "slug": "flood-fill",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Matrix"
+  ],
+  "companyTags": [],
+  "language": "python",
+  "runtime": "1 ms",
+  "memory": "12.3 MB",
+  "submissionId": "2207419155",
+  "acceptedAt": "2026-12-01T18:25:53.558Z",
+  "updatedAt": "2026-12-01T18:25:55.176Z",
+  "url": "https://leetcode.com/problems/flood-fill/",
+  "version": 1
+}

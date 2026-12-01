@@ -47,7 +47,8 @@
     "leetcode/0081-search-in-rotated-sorted-array-ii",
     "leetcode/0300-longest-increasing-subsequence",
     "leetcode/0198-house-robber",
-    "leetcode/0200-number-of-islands"
+    "leetcode/0200-number-of-islands",
+    "leetcode/0733-flood-fill"
   ],
   "Simulation": [
     "leetcode/1929-concatenation-of-array"
@@ -163,7 +164,8 @@
   ],
   "Breadth-First Search": [
     "leetcode/0322-coin-change",
-    "leetcode/0200-number-of-islands"
+    "leetcode/0200-number-of-islands",
+    "leetcode/0733-flood-fill"
   ],
   "Knapsack Problem": [
     "leetcode/0322-coin-change",
@@ -213,7 +215,8 @@
     "leetcode/0063-unique-paths-ii",
     "leetcode/0064-minimum-path-sum",
     "leetcode/3665-twisted-mirror-path-count",
-    "leetcode/0200-number-of-islands"
+    "leetcode/0200-number-of-islands",
+    "leetcode/0733-flood-fill"
   ],
   "Boyer–Moore Majority Vote Algorithm": [
     "leetcode/0229-majority-element-ii"
@@ -283,7 +286,8 @@
     "leetcode/0141-linked-list-cycle"
   ],
   "Depth-First Search": [
-    "leetcode/0200-number-of-islands"
+    "leetcode/0200-number-of-islands",
+    "leetcode/0733-flood-fill"
   ],
   "Union-Find": [
     "leetcode/0200-number-of-islands"

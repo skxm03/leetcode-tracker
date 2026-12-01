@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**66** problems solved — 23 Easy · 41 Medium · 2 Hard
+**67** problems solved — 24 Easy · 41 Medium · 2 Hard
 
 ## Contents
 
@@ -62,6 +62,7 @@
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
 | 0680 | [Valid Palindrome II](0680-valid-palindrome-ii/README.md) | Easy | Two Pointers, String, Greedy |
 | 0704 | [Binary Search](0704-binary-search/README.md) | Easy | Array, Binary Search |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | Array, Depth-First Search, Breadth-First Search, Matrix |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy | Array, Dynamic Programming |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy | Array, Greedy |
 | 0875 | [Koko Eating Bananas](0875-koko-eating-bananas/README.md) | Medium | Array, Binary Search |
@@ -83,7 +84,7 @@
 
 ## By Difficulty
 
-### Easy (23)
+### Easy (24)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -106,6 +107,7 @@
 | 0374 | [Guess Number Higher or Lower](0374-guess-number-higher-or-lower/README.md) | Binary Search, Interactive |
 | 0680 | [Valid Palindrome II](0680-valid-palindrome-ii/README.md) | Two Pointers, String, Greedy |
 | 0704 | [Binary Search](0704-binary-search/README.md) | Array, Binary Search |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Array, Depth-First Search, Breadth-First Search, Matrix |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Array, Dynamic Programming |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Array, Greedy |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
@@ -167,7 +169,7 @@
 ## By Topic
 
 <details>
-<summary>Array (48)</summary>
+<summary>Array (49)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -204,6 +206,7 @@
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0704 | [Binary Search](0704-binary-search/README.md) | Easy |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy |
 | 0875 | [Koko Eating Bananas](0875-koko-eating-bananas/README.md) | Medium |
@@ -250,12 +253,13 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (2)</summary>
+<summary>Breadth-First Search (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 
 </details>
 
@@ -319,11 +323,12 @@
 </details>
 
 <details>
-<summary>Depth-First Search (1)</summary>
+<summary>Depth-First Search (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 
 </details>
 
@@ -499,7 +504,7 @@
 </details>
 
 <details>
-<summary>Matrix (5)</summary>
+<summary>Matrix (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -507,6 +512,7 @@
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 3665 | [Twisted Mirror Path Count](3665-twisted-mirror-path-count/README.md) | Medium |
 
 </details>
@@ -710,7 +716,7 @@
 ## By Language
 
 <details>
-<summary>python (66)</summary>
+<summary>python (67)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -762,6 +768,7 @@
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium |
 | 0680 | [Valid Palindrome II](0680-valid-palindrome-ii/README.md) | Easy |
 | 0704 | [Binary Search](0704-binary-search/README.md) | Easy |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy |
 | 0875 | [Koko Eating Bananas](0875-koko-eating-bananas/README.md) | Medium |
@@ -787,6 +794,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | 2026-12-01 |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | 2026-12-01 |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-11-23 |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-11-23 |
@@ -801,4 +809,3 @@
 | 0875 | [Koko Eating Bananas](0875-koko-eating-bananas/README.md) | Medium | 2026-11-12 |
 | 0069 | [Sqrt(x)](0069-sqrtx/README.md) | Easy | 2026-11-11 |
 | 0374 | [Guess Number Higher or Lower](0374-guess-number-higher-or-lower/README.md) | Easy | 2026-11-11 |
-| 0035 | [Search Insert Position](0035-search-insert-position/README.md) | Easy | 2026-11-10 |
