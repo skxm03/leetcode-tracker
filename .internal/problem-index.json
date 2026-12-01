@@ -913,5 +913,21 @@
     ],
     "language": "python",
     "acceptedAt": "2026-11-23T13:51:32.818Z"
+  },
+  {
+    "folderId": "leetcode/0200-number-of-islands",
+    "frontendId": "200",
+    "title": "Number of Islands",
+    "slug": "number-of-islands",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Union-Find",
+      "Matrix"
+    ],
+    "language": "python",
+    "acceptedAt": "2026-12-01T18:10:26.058Z"
   }
 ]

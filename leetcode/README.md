@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**65** problems solved — 23 Easy · 40 Medium · 2 Hard
+**66** problems solved — 23 Easy · 41 Medium · 2 Hard
 
 ## Contents
 
@@ -44,6 +44,7 @@
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | Array, Binary Search |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium | Array, Math, Two Pointers |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | Array, Dynamic Programming |
+| 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0206 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy | Linked List, Recursion |
 | 0219 | [Contains Duplicate II](0219-contains-duplicate-ii/README.md) | Easy | Array, Hash Table, Sliding Window |
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm |
@@ -110,7 +111,7 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Array, Simulation |
 
-### Medium (40)
+### Medium (41)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -130,6 +131,7 @@
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Array, Binary Search |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Array, Math, Two Pointers |
 | 0198 | [House Robber](0198-house-robber/README.md) | Array, Dynamic Programming |
+| 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Array, Prefix Sum |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
@@ -165,7 +167,7 @@
 ## By Topic
 
 <details>
-<summary>Array (47)</summary>
+<summary>Array (48)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -192,6 +194,7 @@
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
+| 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0219 | [Contains Duplicate II](0219-contains-duplicate-ii/README.md) | Easy |
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium |
@@ -247,10 +250,11 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (1)</summary>
+<summary>Breadth-First Search (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
 
 </details>
@@ -311,6 +315,15 @@
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0912 | [Sort an Array](0912-sort-an-array/README.md) | Medium |
+
+</details>
+
+<details>
+<summary>Depth-First Search (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 
 </details>
 
@@ -486,13 +499,14 @@
 </details>
 
 <details>
-<summary>Matrix (4)</summary>
+<summary>Matrix (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0036 | [Valid Sudoku](0036-valid-sudoku/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
+| 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 3665 | [Twisted Mirror Path Count](3665-twisted-mirror-path-count/README.md) | Medium |
 
 </details>
@@ -684,10 +698,19 @@
 
 </details>
 
+<details>
+<summary>Union-Find (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
+
+</details>
+
 ## By Language
 
 <details>
-<summary>python (65)</summary>
+<summary>python (66)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -721,6 +744,7 @@
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
+| 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0206 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy |
 | 0219 | [Contains Duplicate II](0219-contains-duplicate-ii/README.md) | Easy |
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium |
@@ -763,6 +787,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | 2026-12-01 |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-11-23 |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-11-23 |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | 2026-11-17 |
@@ -777,4 +802,3 @@
 | 0069 | [Sqrt(x)](0069-sqrtx/README.md) | Easy | 2026-11-11 |
 | 0374 | [Guess Number Higher or Lower](0374-guess-number-higher-or-lower/README.md) | Easy | 2026-11-11 |
 | 0035 | [Search Insert Position](0035-search-insert-position/README.md) | Easy | 2026-11-10 |
-| 0704 | [Binary Search](0704-binary-search/README.md) | Easy | 2026-11-10 |

@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "problemId": "200",
+  "frontendId": "200",
+  "title": "Number of Islands",
+  "slug": "number-of-islands",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Matrix"
+  ],
+  "companyTags": [],
+  "language": "python",
+  "runtime": "242 ms",
+  "memory": "27.8 MB",
+  "submissionId": "2207407201",
+  "acceptedAt": "2026-12-01T18:10:26.058Z",
+  "updatedAt": "2026-12-01T18:10:27.173Z",
+  "url": "https://leetcode.com/problems/number-of-islands/",
+  "version": 1
+}
