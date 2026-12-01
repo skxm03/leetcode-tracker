@@ -944,5 +944,19 @@
     ],
     "language": "python",
     "acceptedAt": "2026-12-01T18:25:53.558Z"
+  },
+  {
+    "folderId": "leetcode/0994-rotting-oranges",
+    "frontendId": "994",
+    "title": "Rotting Oranges",
+    "slug": "rotting-oranges",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Breadth-First Search",
+      "Matrix"
+    ],
+    "language": "python",
+    "acceptedAt": "2026-12-01T18:43:00.459Z"
   }
 ]

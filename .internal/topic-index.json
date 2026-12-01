@@ -48,7 +48,8 @@
     "leetcode/0300-longest-increasing-subsequence",
     "leetcode/0198-house-robber",
     "leetcode/0200-number-of-islands",
-    "leetcode/0733-flood-fill"
+    "leetcode/0733-flood-fill",
+    "leetcode/0994-rotting-oranges"
   ],
   "Simulation": [
     "leetcode/1929-concatenation-of-array"
@@ -165,7 +166,8 @@
   "Breadth-First Search": [
     "leetcode/0322-coin-change",
     "leetcode/0200-number-of-islands",
-    "leetcode/0733-flood-fill"
+    "leetcode/0733-flood-fill",
+    "leetcode/0994-rotting-oranges"
   ],
   "Knapsack Problem": [
     "leetcode/0322-coin-change",
@@ -216,7 +218,8 @@
     "leetcode/0064-minimum-path-sum",
     "leetcode/3665-twisted-mirror-path-count",
     "leetcode/0200-number-of-islands",
-    "leetcode/0733-flood-fill"
+    "leetcode/0733-flood-fill",
+    "leetcode/0994-rotting-oranges"
   ],
   "Boyer–Moore Majority Vote Algorithm": [
     "leetcode/0229-majority-element-ii"

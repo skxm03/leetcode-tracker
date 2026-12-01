@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**67** problems solved — 24 Easy · 41 Medium · 2 Hard
+**68** problems solved — 24 Easy · 42 Medium · 2 Hard
 
 ## Contents
 
@@ -69,6 +69,7 @@
 | 0881 | [Boats to Save People](0881-boats-to-save-people/README.md) | Medium | Array, Two Pointers, Greedy, Sorting, Timsort |
 | 0912 | [Sort an Array](0912-sort-an-array/README.md) | Medium | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Merge Sort, Bucket Sort, Radix Sort, Counting Sort |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | Array, Two Pointers, Greedy, Sorting |
+| 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | Array, Breadth-First Search, Matrix |
 | 1011 | [Capacity To Ship Packages Within D Days](1011-capacity-to-ship-packages-within-d-days/README.md) | Medium | Array, Binary Search |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium | Array, Greedy, Sorting, Hungarian Algorithm, Successive Shortest Path Algorithm |
 | 1035 | [Uncrossed Lines](1035-uncrossed-lines/README.md) | Medium | Array, Dynamic Programming, Longest Common Subsequence |
@@ -113,7 +114,7 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Array, Simulation |
 
-### Medium (41)
+### Medium (42)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -148,6 +149,7 @@
 | 0881 | [Boats to Save People](0881-boats-to-save-people/README.md) | Array, Two Pointers, Greedy, Sorting, Timsort |
 | 0912 | [Sort an Array](0912-sort-an-array/README.md) | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Merge Sort, Bucket Sort, Radix Sort, Counting Sort |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Array, Two Pointers, Greedy, Sorting |
+| 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Array, Breadth-First Search, Matrix |
 | 1011 | [Capacity To Ship Packages Within D Days](1011-capacity-to-ship-packages-within-d-days/README.md) | Array, Binary Search |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Array, Greedy, Sorting, Hungarian Algorithm, Successive Shortest Path Algorithm |
 | 1035 | [Uncrossed Lines](1035-uncrossed-lines/README.md) | Array, Dynamic Programming, Longest Common Subsequence |
@@ -169,7 +171,7 @@
 ## By Topic
 
 <details>
-<summary>Array (49)</summary>
+<summary>Array (50)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -213,6 +215,7 @@
 | 0881 | [Boats to Save People](0881-boats-to-save-people/README.md) | Medium |
 | 0912 | [Sort an Array](0912-sort-an-array/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
+| 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1011 | [Capacity To Ship Packages Within D Days](1011-capacity-to-ship-packages-within-d-days/README.md) | Medium |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1035 | [Uncrossed Lines](1035-uncrossed-lines/README.md) | Medium |
@@ -253,13 +256,14 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (3)</summary>
+<summary>Breadth-First Search (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
+| 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 
 </details>
 
@@ -504,7 +508,7 @@
 </details>
 
 <details>
-<summary>Matrix (6)</summary>
+<summary>Matrix (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -513,6 +517,7 @@
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
+| 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 3665 | [Twisted Mirror Path Count](3665-twisted-mirror-path-count/README.md) | Medium |
 
 </details>
@@ -716,7 +721,7 @@
 ## By Language
 
 <details>
-<summary>python (67)</summary>
+<summary>python (68)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -775,6 +780,7 @@
 | 0881 | [Boats to Save People](0881-boats-to-save-people/README.md) | Medium |
 | 0912 | [Sort an Array](0912-sort-an-array/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
+| 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1011 | [Capacity To Ship Packages Within D Days](1011-capacity-to-ship-packages-within-d-days/README.md) | Medium |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1035 | [Uncrossed Lines](1035-uncrossed-lines/README.md) | Medium |
@@ -794,6 +800,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-01 |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | 2026-12-01 |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | 2026-12-01 |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-11-23 |
@@ -808,4 +815,3 @@
 | 1011 | [Capacity To Ship Packages Within D Days](1011-capacity-to-ship-packages-within-d-days/README.md) | Medium | 2026-11-12 |
 | 0875 | [Koko Eating Bananas](0875-koko-eating-bananas/README.md) | Medium | 2026-11-12 |
 | 0069 | [Sqrt(x)](0069-sqrtx/README.md) | Easy | 2026-11-11 |
-| 0374 | [Guess Number Higher or Lower](0374-guess-number-higher-or-lower/README.md) | Easy | 2026-11-11 |
