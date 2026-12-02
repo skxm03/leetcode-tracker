@@ -50,7 +50,8 @@
     "leetcode/0200-number-of-islands",
     "leetcode/0733-flood-fill",
     "leetcode/0994-rotting-oranges",
-    "leetcode/1091-shortest-path-in-binary-matrix"
+    "leetcode/1091-shortest-path-in-binary-matrix",
+    "leetcode/1020-number-of-enclaves"
   ],
   "Simulation": [
     "leetcode/1929-concatenation-of-array"
@@ -169,7 +170,8 @@
     "leetcode/0200-number-of-islands",
     "leetcode/0733-flood-fill",
     "leetcode/0994-rotting-oranges",
-    "leetcode/1091-shortest-path-in-binary-matrix"
+    "leetcode/1091-shortest-path-in-binary-matrix",
+    "leetcode/1020-number-of-enclaves"
   ],
   "Knapsack Problem": [
     "leetcode/0322-coin-change",
@@ -222,7 +224,8 @@
     "leetcode/0200-number-of-islands",
     "leetcode/0733-flood-fill",
     "leetcode/0994-rotting-oranges",
-    "leetcode/1091-shortest-path-in-binary-matrix"
+    "leetcode/1091-shortest-path-in-binary-matrix",
+    "leetcode/1020-number-of-enclaves"
   ],
   "Boyer–Moore Majority Vote Algorithm": [
     "leetcode/0229-majority-element-ii"
@@ -293,9 +296,11 @@
   ],
   "Depth-First Search": [
     "leetcode/0200-number-of-islands",
-    "leetcode/0733-flood-fill"
+    "leetcode/0733-flood-fill",
+    "leetcode/1020-number-of-enclaves"
   ],
   "Union-Find": [
-    "leetcode/0200-number-of-islands"
+    "leetcode/0200-number-of-islands",
+    "leetcode/1020-number-of-enclaves"
   ]
 }

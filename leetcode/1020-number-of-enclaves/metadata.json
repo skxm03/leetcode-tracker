@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "problemId": "1073",
+  "frontendId": "1020",
+  "title": "Number of Enclaves",
+  "slug": "number-of-enclaves",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Matrix"
+  ],
+  "companyTags": [],
+  "language": "python",
+  "runtime": "100 ms",
+  "memory": "13.2 MB",
+  "submissionId": "2207844485",
+  "acceptedAt": "2026-12-02T10:47:20.034Z",
+  "updatedAt": "2026-12-02T10:47:21.092Z",
+  "url": "https://leetcode.com/problems/number-of-enclaves/",
+  "version": 1
+}
