@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**70** problems solved — 24 Easy · 44 Medium · 2 Hard
+**71** problems solved — 24 Easy · 45 Medium · 2 Hard
 
 ## Contents
 
@@ -38,6 +38,7 @@
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Array, Dynamic Programming |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Array, Dynamic Programming, Greedy |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy | Two Pointers, String |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium | Array, Greedy |
 | 0135 | [Candy](0135-candy/README.md) | Hard | Array, Greedy |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm |
@@ -116,7 +117,7 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Array, Simulation |
 
-### Medium (44)
+### Medium (45)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -132,6 +133,7 @@
 | 0075 | [Sort Colors](0075-sort-colors/README.md) | Array, Two Pointers, Sorting, Quicksort, Bubble Sort |
 | 0081 | [Search in Rotated Sorted Array II](0081-search-in-rotated-sorted-array-ii/README.md) | Array, Binary Search |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Array, Dynamic Programming, Greedy |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Array, Greedy |
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Array, Binary Search |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Array, Math, Two Pointers |
@@ -175,7 +177,7 @@
 ## By Topic
 
 <details>
-<summary>Array (52)</summary>
+<summary>Array (53)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -197,6 +199,7 @@
 | 0088 | [Merge Sorted Array](0088-merge-sorted-array/README.md) | Easy |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0135 | [Candy](0135-candy/README.md) | Hard |
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium |
@@ -262,10 +265,11 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (6)</summary>
+<summary>Breadth-First Search (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
@@ -335,10 +339,11 @@
 </details>
 
 <details>
-<summary>Depth-First Search (3)</summary>
+<summary>Depth-First Search (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
@@ -517,13 +522,14 @@
 </details>
 
 <details>
-<summary>Matrix (9)</summary>
+<summary>Matrix (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0036 | [Valid Sudoku](0036-valid-sudoku/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
@@ -721,10 +727,11 @@
 </details>
 
 <details>
-<summary>Union-Find (2)</summary>
+<summary>Union-Find (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
 
@@ -733,7 +740,7 @@
 ## By Language
 
 <details>
-<summary>python (70)</summary>
+<summary>python (71)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -761,6 +768,7 @@
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0135 | [Candy](0135-candy/README.md) | Hard |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy |
@@ -814,6 +822,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | 2026-12-02 |
 | 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium | 2026-12-02 |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | 2026-12-01 |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-01 |
@@ -828,4 +837,3 @@
 | 0081 | [Search in Rotated Sorted Array II](0081-search-in-rotated-sorted-array-ii/README.md) | Medium | 2026-11-14 |
 | 0033 | [Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array/README.md) | Medium | 2026-11-13 |
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | 2026-11-13 |
-| 1011 | [Capacity To Ship Packages Within D Days](1011-capacity-to-ship-packages-within-d-days/README.md) | Medium | 2026-11-12 |

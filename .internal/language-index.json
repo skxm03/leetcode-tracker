@@ -69,6 +69,7 @@
     "leetcode/0733-flood-fill",
     "leetcode/0994-rotting-oranges",
     "leetcode/1091-shortest-path-in-binary-matrix",
-    "leetcode/1020-number-of-enclaves"
+    "leetcode/1020-number-of-enclaves",
+    "leetcode/0130-surrounded-regions"
   ]
 }
