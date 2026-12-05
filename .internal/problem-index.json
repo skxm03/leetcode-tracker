@@ -1004,5 +1004,22 @@
     ],
     "language": "python",
     "acceptedAt": "2026-12-02T10:48:13.333Z"
+  },
+  {
+    "folderId": "leetcode/0718-maximum-length-of-repeated-subarray",
+    "frontendId": "718",
+    "title": "Maximum Length of Repeated Subarray",
+    "slug": "maximum-length-of-repeated-subarray",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Binary Search",
+      "Dynamic Programming",
+      "Sliding Window",
+      "Rolling Hash",
+      "Hash Function"
+    ],
+    "language": "python",
+    "acceptedAt": "2026-12-05T12:06:14.055Z"
   }
 ]

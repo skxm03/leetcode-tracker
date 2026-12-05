@@ -1,0 +1,25 @@
+{
+  "platform": "leetcode",
+  "problemId": "718",
+  "frontendId": "718",
+  "title": "Maximum Length of Repeated Subarray",
+  "slug": "maximum-length-of-repeated-subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Binary Search",
+    "Dynamic Programming",
+    "Sliding Window",
+    "Rolling Hash",
+    "Hash Function"
+  ],
+  "companyTags": [],
+  "language": "python",
+  "runtime": "5498 ms",
+  "memory": "91.2 MB",
+  "submissionId": "2209959261",
+  "acceptedAt": "2026-12-05T12:06:14.055Z",
+  "updatedAt": "2026-12-05T12:06:15.181Z",
+  "url": "https://leetcode.com/problems/maximum-length-of-repeated-subarray/",
+  "version": 1
+}
