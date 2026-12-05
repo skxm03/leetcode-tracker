@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "problemId": "673",
+  "frontendId": "673",
+  "title": "Number of Longest Increasing Subsequence",
+  "slug": "number-of-longest-increasing-subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Binary Indexed Tree",
+    "Segment Tree",
+    "Longest Increasing Subsequence"
+  ],
+  "companyTags": [],
+  "language": "python",
+  "runtime": "760 ms",
+  "memory": "12.4 MB",
+  "submissionId": "2209997272",
+  "acceptedAt": "2026-12-05T13:22:35.541Z",
+  "updatedAt": "2026-12-05T13:22:36.618Z",
+  "url": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
+  "version": 1
+}

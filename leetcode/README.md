@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**72** problems solved — 24 Easy · 46 Medium · 2 Hard
+**73** problems solved — 24 Easy · 47 Medium · 2 Hard
 
 ## Contents
 
@@ -61,6 +61,7 @@
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | String, Dynamic Programming |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium | Array, Dynamic Programming, Binary Indexed Tree, Segment Tree, Longest Increasing Subsequence |
 | 0680 | [Valid Palindrome II](0680-valid-palindrome-ii/README.md) | Easy | Two Pointers, String, Greedy |
 | 0704 | [Binary Search](0704-binary-search/README.md) | Easy | Array, Binary Search |
 | 0718 | [Maximum Length of Repeated Subarray](0718-maximum-length-of-repeated-subarray/README.md) | Medium | Array, Binary Search, Dynamic Programming, Sliding Window, Rolling Hash, Hash Function |
@@ -118,7 +119,7 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Array, Simulation |
 
-### Medium (46)
+### Medium (47)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -150,6 +151,7 @@
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | String, Dynamic Programming |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | String, Dynamic Programming, Longest Common Subsequence |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Array, Dynamic Programming, Binary Indexed Tree, Segment Tree, Longest Increasing Subsequence |
 | 0718 | [Maximum Length of Repeated Subarray](0718-maximum-length-of-repeated-subarray/README.md) | Array, Binary Search, Dynamic Programming, Sliding Window, Rolling Hash, Hash Function |
 | 0875 | [Koko Eating Bananas](0875-koko-eating-bananas/README.md) | Array, Binary Search |
 | 0881 | [Boats to Save People](0881-boats-to-save-people/README.md) | Array, Two Pointers, Greedy, Sorting, Timsort |
@@ -179,7 +181,7 @@
 ## By Topic
 
 <details>
-<summary>Array (54)</summary>
+<summary>Array (55)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -216,6 +218,7 @@
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 | 0704 | [Binary Search](0704-binary-search/README.md) | Easy |
 | 0718 | [Maximum Length of Repeated Subarray](0718-maximum-length-of-repeated-subarray/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
@@ -237,6 +240,15 @@
 | 2208 | [Minimum Operations to Halve Array Sum](2208-minimum-operations-to-halve-array-sum/README.md) | Medium |
 | 2279 | [Maximum Bags With Full Capacity of Rocks](2279-maximum-bags-with-full-capacity-of-rocks/README.md) | Medium |
 | 3665 | [Twisted Mirror Path Count](3665-twisted-mirror-path-count/README.md) | Medium |
+
+</details>
+
+<details>
+<summary>Binary Indexed Tree (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 
 </details>
 
@@ -365,7 +377,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (20)</summary>
+<summary>Dynamic Programming (21)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -383,6 +395,7 @@
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 | 0718 | [Maximum Length of Repeated Subarray](0718-maximum-length-of-repeated-subarray/README.md) | Medium |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 1035 | [Uncrossed Lines](1035-uncrossed-lines/README.md) | Medium |
@@ -514,11 +527,12 @@
 </details>
 
 <details>
-<summary>Longest Increasing Subsequence (1)</summary>
+<summary>Longest Increasing Subsequence (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 
 </details>
 
@@ -634,6 +648,15 @@
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0718 | [Maximum Length of Repeated Subarray](0718-maximum-length-of-repeated-subarray/README.md) | Medium |
+
+</details>
+
+<details>
+<summary>Segment Tree (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 
 </details>
 
@@ -764,7 +787,7 @@
 ## By Language
 
 <details>
-<summary>python (72)</summary>
+<summary>python (73)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -815,6 +838,7 @@
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 | 0680 | [Valid Palindrome II](0680-valid-palindrome-ii/README.md) | Easy |
 | 0704 | [Binary Search](0704-binary-search/README.md) | Easy |
 | 0718 | [Maximum Length of Repeated Subarray](0718-maximum-length-of-repeated-subarray/README.md) | Medium |
@@ -847,6 +871,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium | 2026-12-05 |
 | 0718 | [Maximum Length of Repeated Subarray](0718-maximum-length-of-repeated-subarray/README.md) | Medium | 2026-12-05 |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | 2026-12-02 |
 | 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium | 2026-12-02 |
@@ -861,4 +886,3 @@
 | 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy | 2026-11-15 |
 | 0206 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy | 2026-11-15 |
 | 0081 | [Search in Rotated Sorted Array II](0081-search-in-rotated-sorted-array-ii/README.md) | Medium | 2026-11-14 |
-| 0033 | [Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array/README.md) | Medium | 2026-11-13 |
