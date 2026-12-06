@@ -1037,5 +1037,18 @@
     ],
     "language": "python",
     "acceptedAt": "2026-12-05T13:22:35.541Z"
+  },
+  {
+    "folderId": "leetcode/1312-minimum-insertion-steps-to-make-a-string-palindrome",
+    "frontendId": "1312",
+    "title": "Minimum Insertion Steps to Make a String Palindrome",
+    "slug": "minimum-insertion-steps-to-make-a-string-palindrome",
+    "difficulty": "Hard",
+    "topics": [
+      "String",
+      "Dynamic Programming"
+    ],
+    "language": "python",
+    "acceptedAt": "2026-12-06T09:31:05.619Z"
   }
 ]

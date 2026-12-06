@@ -81,7 +81,8 @@
     "leetcode/1143-longest-common-subsequence",
     "leetcode/0583-delete-operation-for-two-strings",
     "leetcode/0115-distinct-subsequences",
-    "leetcode/0516-longest-palindromic-subsequence"
+    "leetcode/0516-longest-palindromic-subsequence",
+    "leetcode/1312-minimum-insertion-steps-to-make-a-string-palindrome"
   ],
   "Sorting": [
     "leetcode/0242-valid-anagram",
@@ -168,7 +169,8 @@
     "leetcode/0198-house-robber",
     "leetcode/1137-n-th-tribonacci-number",
     "leetcode/0718-maximum-length-of-repeated-subarray",
-    "leetcode/0673-number-of-longest-increasing-subsequence"
+    "leetcode/0673-number-of-longest-increasing-subsequence",
+    "leetcode/1312-minimum-insertion-steps-to-make-a-string-palindrome"
   ],
   "Breadth-First Search": [
     "leetcode/0322-coin-change",

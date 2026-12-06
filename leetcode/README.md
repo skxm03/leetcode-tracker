@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**73** problems solved — 24 Easy · 47 Medium · 2 Hard
+**74** problems solved — 24 Easy · 47 Medium · 3 Hard
 
 ## Contents
 
@@ -80,6 +80,7 @@
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | Array, Breadth-First Search, Matrix |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | Math, Dynamic Programming, Memoization |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | String, Dynamic Programming |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium | Array, Hash Table, Greedy, Sorting, Heap (Priority Queue) |
 | 1529 | [Minimum Suffix Flips](1529-minimum-suffix-flips/README.md) | Medium | String, Greedy |
 | 1877 | [Minimize Maximum Pair Sum in Array](1877-minimize-maximum-pair-sum-in-array/README.md) | Medium | Array, Two Pointers, Greedy, Sorting |
@@ -171,12 +172,13 @@
 | 2279 | [Maximum Bags With Full Capacity of Rocks](2279-maximum-bags-with-full-capacity-of-rocks/README.md) | Array, Greedy, Sorting |
 | 3665 | [Twisted Mirror Path Count](3665-twisted-mirror-path-count/README.md) | Array, Dynamic Programming, Matrix |
 
-### Hard (2)
+### Hard (3)
 
 | # | Title | Topics |
 | --- | --- | --- |
 | 0115 | [Distinct Subsequences](0115-distinct-subsequences/README.md) | String, Dynamic Programming |
 | 0135 | [Candy](0135-candy/README.md) | Array, Greedy |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | String, Dynamic Programming |
 
 ## By Topic
 
@@ -377,7 +379,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (21)</summary>
+<summary>Dynamic Programming (22)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -401,6 +403,7 @@
 | 1035 | [Uncrossed Lines](1035-uncrossed-lines/README.md) | Medium |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard |
 | 3665 | [Twisted Mirror Path Count](3665-twisted-mirror-path-count/README.md) | Medium |
 
 </details>
@@ -705,7 +708,7 @@
 </details>
 
 <details>
-<summary>String (11)</summary>
+<summary>String (12)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -719,6 +722,7 @@
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium |
 | 0680 | [Valid Palindrome II](0680-valid-palindrome-ii/README.md) | Easy |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard |
 | 1529 | [Minimum Suffix Flips](1529-minimum-suffix-flips/README.md) | Medium |
 
 </details>
@@ -787,7 +791,7 @@
 ## By Language
 
 <details>
-<summary>python (73)</summary>
+<summary>python (74)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -857,6 +861,7 @@
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium |
 | 1529 | [Minimum Suffix Flips](1529-minimum-suffix-flips/README.md) | Medium |
 | 1877 | [Minimize Maximum Pair Sum in Array](1877-minimize-maximum-pair-sum-in-array/README.md) | Medium |
@@ -871,6 +876,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | 2026-12-06 |
 | 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium | 2026-12-05 |
 | 0718 | [Maximum Length of Repeated Subarray](0718-maximum-length-of-repeated-subarray/README.md) | Medium | 2026-12-05 |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | 2026-12-02 |
@@ -885,4 +891,3 @@
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | 2026-11-16 |
 | 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy | 2026-11-15 |
 | 0206 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy | 2026-11-15 |
-| 0081 | [Search in Rotated Sorted Array II](0081-search-in-rotated-sorted-array-ii/README.md) | Medium | 2026-11-14 |
