@@ -74,6 +74,7 @@
     "leetcode/0718-maximum-length-of-repeated-subarray",
     "leetcode/0673-number-of-longest-increasing-subsequence",
     "leetcode/1312-minimum-insertion-steps-to-make-a-string-palindrome",
-    "leetcode/0078-subsets"
+    "leetcode/0078-subsets",
+    "leetcode/0090-subsets-ii"
   ]
 }

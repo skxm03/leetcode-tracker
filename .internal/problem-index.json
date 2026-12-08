@@ -1064,5 +1064,19 @@
     ],
     "language": "python",
     "acceptedAt": "2026-12-08T19:44:25.932Z"
+  },
+  {
+    "folderId": "leetcode/0090-subsets-ii",
+    "frontendId": "90",
+    "title": "Subsets II",
+    "slug": "subsets-ii",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Backtracking",
+      "Bit Manipulation"
+    ],
+    "language": "python",
+    "acceptedAt": "2026-12-08T19:46:47.454Z"
   }
 ]

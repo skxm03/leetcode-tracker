@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**75** problems solved — 24 Easy · 48 Medium · 3 Hard
+**76** problems solved — 24 Easy · 49 Medium · 3 Hard
 
 ## Contents
 
@@ -35,6 +35,7 @@
 | 0078 | [Subsets](0078-subsets/README.md) | Medium | Array, Backtracking, Bit Manipulation |
 | 0081 | [Search in Rotated Sorted Array II](0081-search-in-rotated-sorted-array-ii/README.md) | Medium | Array, Binary Search |
 | 0088 | [Merge Sorted Array](0088-merge-sorted-array/README.md) | Easy | Array, Two Pointers, Sorting |
+| 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium | Array, Backtracking, Bit Manipulation |
 | 0115 | [Distinct Subsequences](0115-distinct-subsequences/README.md) | Hard | String, Dynamic Programming |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Array, Dynamic Programming |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Array, Dynamic Programming, Greedy |
@@ -121,7 +122,7 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Array, Simulation |
 
-### Medium (48)
+### Medium (49)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -137,6 +138,7 @@
 | 0075 | [Sort Colors](0075-sort-colors/README.md) | Array, Two Pointers, Sorting, Quicksort, Bubble Sort |
 | 0078 | [Subsets](0078-subsets/README.md) | Array, Backtracking, Bit Manipulation |
 | 0081 | [Search in Rotated Sorted Array II](0081-search-in-rotated-sorted-array-ii/README.md) | Array, Binary Search |
+| 0090 | [Subsets II](0090-subsets-ii/README.md) | Array, Backtracking, Bit Manipulation |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Array, Dynamic Programming, Greedy |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Array, Greedy |
@@ -185,7 +187,7 @@
 ## By Topic
 
 <details>
-<summary>Array (56)</summary>
+<summary>Array (57)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -206,6 +208,7 @@
 | 0078 | [Subsets](0078-subsets/README.md) | Medium |
 | 0081 | [Search in Rotated Sorted Array II](0081-search-in-rotated-sorted-array-ii/README.md) | Medium |
 | 0088 | [Merge Sorted Array](0088-merge-sorted-array/README.md) | Easy |
+| 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
@@ -249,11 +252,12 @@
 </details>
 
 <details>
-<summary>Backtracking (1)</summary>
+<summary>Backtracking (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium |
+| 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium |
 
 </details>
 
@@ -286,11 +290,12 @@
 </details>
 
 <details>
-<summary>Bit Manipulation (1)</summary>
+<summary>Bit Manipulation (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium |
+| 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium |
 
 </details>
 
@@ -812,7 +817,7 @@
 ## By Language
 
 <details>
-<summary>python (75)</summary>
+<summary>python (76)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -837,6 +842,7 @@
 | 0078 | [Subsets](0078-subsets/README.md) | Medium |
 | 0081 | [Search in Rotated Sorted Array II](0081-search-in-rotated-sorted-array-ii/README.md) | Medium |
 | 0088 | [Merge Sorted Array](0088-merge-sorted-array/README.md) | Easy |
+| 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium |
 | 0115 | [Distinct Subsequences](0115-distinct-subsequences/README.md) | Hard |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
@@ -898,6 +904,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium | 2026-12-08 |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium | 2026-12-08 |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | 2026-12-06 |
 | 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium | 2026-12-05 |
@@ -912,4 +919,3 @@
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-11-23 |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | 2026-11-17 |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | 2026-11-16 |
-| 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy | 2026-11-15 |
