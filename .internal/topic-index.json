@@ -54,7 +54,8 @@
     "leetcode/1020-number-of-enclaves",
     "leetcode/0130-surrounded-regions",
     "leetcode/0718-maximum-length-of-repeated-subarray",
-    "leetcode/0673-number-of-longest-increasing-subsequence"
+    "leetcode/0673-number-of-longest-increasing-subsequence",
+    "leetcode/0078-subsets"
   ],
   "Simulation": [
     "leetcode/1929-concatenation-of-array"
@@ -328,5 +329,11 @@
   ],
   "Segment Tree": [
     "leetcode/0673-number-of-longest-increasing-subsequence"
+  ],
+  "Backtracking": [
+    "leetcode/0078-subsets"
+  ],
+  "Bit Manipulation": [
+    "leetcode/0078-subsets"
   ]
 }

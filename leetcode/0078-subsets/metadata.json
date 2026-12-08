@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "78",
+  "frontendId": "78",
+  "title": "Subsets",
+  "slug": "subsets",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Backtracking",
+    "Bit Manipulation"
+  ],
+  "companyTags": [],
+  "language": "python",
+  "runtime": "0 ms",
+  "memory": "12.5 MB",
+  "submissionId": "2212657145",
+  "acceptedAt": "2026-12-08T19:44:25.932Z",
+  "updatedAt": "2026-12-08T19:44:26.901Z",
+  "url": "https://leetcode.com/problems/subsets/",
+  "version": 1
+}
