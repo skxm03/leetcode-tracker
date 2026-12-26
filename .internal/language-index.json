@@ -76,6 +76,7 @@
     "leetcode/1312-minimum-insertion-steps-to-make-a-string-palindrome",
     "leetcode/0078-subsets",
     "leetcode/0090-subsets-ii",
-    "leetcode/0143-reorder-list"
+    "leetcode/0143-reorder-list",
+    "leetcode/0019-remove-nth-node-from-end-of-list"
   ]
 }

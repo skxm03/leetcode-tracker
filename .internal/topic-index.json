@@ -124,7 +124,8 @@
     "leetcode/0011-container-with-most-water",
     "leetcode/0189-rotate-array",
     "leetcode/0141-linked-list-cycle",
-    "leetcode/0143-reorder-list"
+    "leetcode/0143-reorder-list",
+    "leetcode/0019-remove-nth-node-from-end-of-list"
   ],
   "Divide and Conquer": [
     "leetcode/0912-sort-an-array",
@@ -297,7 +298,8 @@
     "leetcode/0206-reverse-linked-list",
     "leetcode/0021-merge-two-sorted-lists",
     "leetcode/0141-linked-list-cycle",
-    "leetcode/0143-reorder-list"
+    "leetcode/0143-reorder-list",
+    "leetcode/0019-remove-nth-node-from-end-of-list"
   ],
   "Recursion": [
     "leetcode/0206-reverse-linked-list",

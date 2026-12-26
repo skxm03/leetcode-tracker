@@ -1,0 +1,21 @@
+{
+  "platform": "leetcode",
+  "problemId": "19",
+  "frontendId": "19",
+  "title": "Remove Nth Node From End of List",
+  "slug": "remove-nth-node-from-end-of-list",
+  "difficulty": "Medium",
+  "topics": [
+    "Linked List",
+    "Two Pointers"
+  ],
+  "companyTags": [],
+  "language": "python",
+  "runtime": "0 ms",
+  "memory": "12.2 MB",
+  "submissionId": "2225434968",
+  "acceptedAt": "2026-12-26T20:09:16.123Z",
+  "updatedAt": "2026-12-26T20:09:17.027Z",
+  "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+  "version": 1
+}

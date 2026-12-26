@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**77** problems solved — 24 Easy · 50 Medium · 3 Hard
+**78** problems solved — 24 Easy · 51 Medium · 3 Hard
 
 ## Contents
 
@@ -19,6 +19,7 @@
 | 0014 | [Longest Common Prefix](0014-longest-common-prefix/README.md) | Easy | Array, String, Trie |
 | 0015 | [3Sum](0015-3sum/README.md) | Medium | Array, Two Pointers, Sorting |
 | 0018 | [4Sum](0018-4sum/README.md) | Medium | Array, Two Pointers, Sorting |
+| 0019 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium | Linked List, Two Pointers |
 | 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy | Linked List, Recursion |
 | 0026 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/README.md) | Easy | Array, Two Pointers |
 | 0027 | [Remove Element](0027-remove-element/README.md) | Easy | Array, Two Pointers |
@@ -123,13 +124,14 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Array, Simulation |
 
-### Medium (50)
+### Medium (51)
 
 | # | Title | Topics |
 | --- | --- | --- |
 | 0011 | [Container With Most Water](0011-container-with-most-water/README.md) | Array, Two Pointers, Greedy |
 | 0015 | [3Sum](0015-3sum/README.md) | Array, Two Pointers, Sorting |
 | 0018 | [4Sum](0018-4sum/README.md) | Array, Two Pointers, Sorting |
+| 0019 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Linked List, Two Pointers |
 | 0033 | [Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array/README.md) | Array, Binary Search |
 | 0036 | [Valid Sudoku](0036-valid-sudoku/README.md) | Array, Hash Table, Matrix |
 | 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Array, Sorting, Quicksort |
@@ -536,10 +538,11 @@
 </details>
 
 <details>
-<summary>Linked List (4)</summary>
+<summary>Linked List (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0019 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium |
 | 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy |
 | 0143 | [Reorder List](0143-reorder-list/README.md) | Medium |
@@ -794,13 +797,14 @@
 </details>
 
 <details>
-<summary>Two Pointers (16)</summary>
+<summary>Two Pointers (17)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0011 | [Container With Most Water](0011-container-with-most-water/README.md) | Medium |
 | 0015 | [3Sum](0015-3sum/README.md) | Medium |
 | 0018 | [4Sum](0018-4sum/README.md) | Medium |
+| 0019 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium |
 | 0026 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/README.md) | Easy |
 | 0027 | [Remove Element](0027-remove-element/README.md) | Easy |
 | 0075 | [Sort Colors](0075-sort-colors/README.md) | Medium |
@@ -831,7 +835,7 @@
 ## By Language
 
 <details>
-<summary>python (77)</summary>
+<summary>python (78)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -840,6 +844,7 @@
 | 0014 | [Longest Common Prefix](0014-longest-common-prefix/README.md) | Easy |
 | 0015 | [3Sum](0015-3sum/README.md) | Medium |
 | 0018 | [4Sum](0018-4sum/README.md) | Medium |
+| 0019 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium |
 | 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy |
 | 0026 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/README.md) | Easy |
 | 0027 | [Remove Element](0027-remove-element/README.md) | Easy |
@@ -919,6 +924,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0019 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium | 2026-12-26 |
 | 0143 | [Reorder List](0143-reorder-list/README.md) | Medium | 2026-12-26 |
 | 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium | 2026-12-08 |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium | 2026-12-08 |
@@ -933,4 +939,3 @@
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | 2026-12-01 |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-11-23 |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-11-23 |
-| 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | 2026-11-17 |

@@ -1093,5 +1093,18 @@
     ],
     "language": "python",
     "acceptedAt": "2026-12-26T19:58:28.604Z"
+  },
+  {
+    "folderId": "leetcode/0019-remove-nth-node-from-end-of-list",
+    "frontendId": "19",
+    "title": "Remove Nth Node From End of List",
+    "slug": "remove-nth-node-from-end-of-list",
+    "difficulty": "Medium",
+    "topics": [
+      "Linked List",
+      "Two Pointers"
+    ],
+    "language": "python",
+    "acceptedAt": "2026-12-26T20:09:16.123Z"
   }
 ]
