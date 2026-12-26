@@ -123,7 +123,8 @@
     "leetcode/0018-4sum",
     "leetcode/0011-container-with-most-water",
     "leetcode/0189-rotate-array",
-    "leetcode/0141-linked-list-cycle"
+    "leetcode/0141-linked-list-cycle",
+    "leetcode/0143-reorder-list"
   ],
   "Divide and Conquer": [
     "leetcode/0912-sort-an-array",
@@ -295,11 +296,13 @@
   "Linked List": [
     "leetcode/0206-reverse-linked-list",
     "leetcode/0021-merge-two-sorted-lists",
-    "leetcode/0141-linked-list-cycle"
+    "leetcode/0141-linked-list-cycle",
+    "leetcode/0143-reorder-list"
   ],
   "Recursion": [
     "leetcode/0206-reverse-linked-list",
-    "leetcode/0021-merge-two-sorted-lists"
+    "leetcode/0021-merge-two-sorted-lists",
+    "leetcode/0143-reorder-list"
   ],
   "Longest Increasing Subsequence": [
     "leetcode/0300-longest-increasing-subsequence",
@@ -338,5 +341,8 @@
   "Bit Manipulation": [
     "leetcode/0078-subsets",
     "leetcode/0090-subsets-ii"
+  ],
+  "Stack": [
+    "leetcode/0143-reorder-list"
   ]
 }

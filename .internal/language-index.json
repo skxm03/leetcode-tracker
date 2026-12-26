@@ -75,6 +75,7 @@
     "leetcode/0673-number-of-longest-increasing-subsequence",
     "leetcode/1312-minimum-insertion-steps-to-make-a-string-palindrome",
     "leetcode/0078-subsets",
-    "leetcode/0090-subsets-ii"
+    "leetcode/0090-subsets-ii",
+    "leetcode/0143-reorder-list"
   ]
 }

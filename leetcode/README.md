@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**76** problems solved — 24 Easy · 49 Medium · 3 Hard
+**77** problems solved — 24 Easy · 50 Medium · 3 Hard
 
 ## Contents
 
@@ -44,6 +44,7 @@
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium | Array, Greedy |
 | 0135 | [Candy](0135-candy/README.md) | Hard | Array, Greedy |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm |
+| 0143 | [Reorder List](0143-reorder-list/README.md) | Medium | Linked List, Two Pointers, Stack, Recursion |
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | Array, Binary Search |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium | Array, Math, Two Pointers |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | Array, Dynamic Programming |
@@ -122,7 +123,7 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Array, Simulation |
 
-### Medium (49)
+### Medium (50)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -142,6 +143,7 @@
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Array, Dynamic Programming, Greedy |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Array, Greedy |
+| 0143 | [Reorder List](0143-reorder-list/README.md) | Linked List, Two Pointers, Stack, Recursion |
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Array, Binary Search |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Array, Math, Two Pointers |
 | 0198 | [House Robber](0198-house-robber/README.md) | Array, Dynamic Programming |
@@ -534,12 +536,13 @@
 </details>
 
 <details>
-<summary>Linked List (3)</summary>
+<summary>Linked List (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy |
+| 0143 | [Reorder List](0143-reorder-list/README.md) | Medium |
 | 0206 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy |
 
 </details>
@@ -662,11 +665,12 @@
 </details>
 
 <details>
-<summary>Recursion (2)</summary>
+<summary>Recursion (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy |
+| 0143 | [Reorder List](0143-reorder-list/README.md) | Medium |
 | 0206 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy |
 
 </details>
@@ -734,6 +738,15 @@
 </details>
 
 <details>
+<summary>Stack (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0143 | [Reorder List](0143-reorder-list/README.md) | Medium |
+
+</details>
+
+<details>
 <summary>String (12)</summary>
 
 | # | Title | Difficulty |
@@ -781,7 +794,7 @@
 </details>
 
 <details>
-<summary>Two Pointers (15)</summary>
+<summary>Two Pointers (16)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -794,6 +807,7 @@
 | 0088 | [Merge Sorted Array](0088-merge-sorted-array/README.md) | Easy |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy |
+| 0143 | [Reorder List](0143-reorder-list/README.md) | Medium |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium |
 | 0344 | [Reverse String](0344-reverse-string/README.md) | Easy |
 | 0680 | [Valid Palindrome II](0680-valid-palindrome-ii/README.md) | Easy |
@@ -817,7 +831,7 @@
 ## By Language
 
 <details>
-<summary>python (76)</summary>
+<summary>python (77)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -851,6 +865,7 @@
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0135 | [Candy](0135-candy/README.md) | Hard |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy |
+| 0143 | [Reorder List](0143-reorder-list/README.md) | Medium |
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
@@ -904,6 +919,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0143 | [Reorder List](0143-reorder-list/README.md) | Medium | 2026-12-26 |
 | 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium | 2026-12-08 |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium | 2026-12-08 |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | 2026-12-06 |
@@ -918,4 +934,3 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-11-23 |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-11-23 |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | 2026-11-17 |
-| 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | 2026-11-16 |
