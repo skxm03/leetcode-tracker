@@ -257,7 +257,8 @@
     "leetcode/0070-climbing-stairs",
     "leetcode/0189-rotate-array",
     "leetcode/0069-sqrtx",
-    "leetcode/1137-n-th-tribonacci-number"
+    "leetcode/1137-n-th-tribonacci-number",
+    "leetcode/0002-add-two-numbers"
   ],
   "Combinatorics": [
     "leetcode/0062-unique-paths"
@@ -299,12 +300,14 @@
     "leetcode/0021-merge-two-sorted-lists",
     "leetcode/0141-linked-list-cycle",
     "leetcode/0143-reorder-list",
-    "leetcode/0019-remove-nth-node-from-end-of-list"
+    "leetcode/0019-remove-nth-node-from-end-of-list",
+    "leetcode/0002-add-two-numbers"
   ],
   "Recursion": [
     "leetcode/0206-reverse-linked-list",
     "leetcode/0021-merge-two-sorted-lists",
-    "leetcode/0143-reorder-list"
+    "leetcode/0143-reorder-list",
+    "leetcode/0002-add-two-numbers"
   ],
   "Longest Increasing Subsequence": [
     "leetcode/0300-longest-increasing-subsequence",

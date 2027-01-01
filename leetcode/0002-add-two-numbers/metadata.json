@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "2",
+  "frontendId": "2",
+  "title": "Add Two Numbers",
+  "slug": "add-two-numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "Linked List",
+    "Math",
+    "Recursion"
+  ],
+  "companyTags": [],
+  "language": "python",
+  "runtime": "10 ms",
+  "memory": "12.2 MB",
+  "submissionId": "2229708869",
+  "acceptedAt": "2027-01-01T18:02:00.073Z",
+  "updatedAt": "2027-01-01T18:02:01.084Z",
+  "url": "https://leetcode.com/problems/add-two-numbers/",
+  "version": 1
+}

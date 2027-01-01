@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**78** problems solved — 24 Easy · 51 Medium · 3 Hard
+**79** problems solved — 24 Easy · 52 Medium · 3 Hard
 
 ## Contents
 
@@ -15,6 +15,7 @@
 | # | Title | Difficulty | Topics |
 | --- | --- | --- | --- |
 | 0001 | [Two Sum](0001-two-sum/README.md) | Easy | Array, Hash Table |
+| 0002 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium | Linked List, Math, Recursion |
 | 0011 | [Container With Most Water](0011-container-with-most-water/README.md) | Medium | Array, Two Pointers, Greedy |
 | 0014 | [Longest Common Prefix](0014-longest-common-prefix/README.md) | Easy | Array, String, Trie |
 | 0015 | [3Sum](0015-3sum/README.md) | Medium | Array, Two Pointers, Sorting |
@@ -124,10 +125,11 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Array, Simulation |
 
-### Medium (51)
+### Medium (52)
 
 | # | Title | Topics |
 | --- | --- | --- |
+| 0002 | [Add Two Numbers](0002-add-two-numbers/README.md) | Linked List, Math, Recursion |
 | 0011 | [Container With Most Water](0011-container-with-most-water/README.md) | Array, Two Pointers, Greedy |
 | 0015 | [3Sum](0015-3sum/README.md) | Array, Two Pointers, Sorting |
 | 0018 | [4Sum](0018-4sum/README.md) | Array, Two Pointers, Sorting |
@@ -538,10 +540,11 @@
 </details>
 
 <details>
-<summary>Linked List (5)</summary>
+<summary>Linked List (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0002 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium |
 | 0019 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium |
 | 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy |
@@ -572,10 +575,11 @@
 </details>
 
 <details>
-<summary>Math (5)</summary>
+<summary>Math (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0002 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
 | 0069 | [Sqrt(x)](0069-sqrtx/README.md) | Easy |
 | 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy |
@@ -668,10 +672,11 @@
 </details>
 
 <details>
-<summary>Recursion (3)</summary>
+<summary>Recursion (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0002 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium |
 | 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy |
 | 0143 | [Reorder List](0143-reorder-list/README.md) | Medium |
 | 0206 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy |
@@ -835,11 +840,12 @@
 ## By Language
 
 <details>
-<summary>python (78)</summary>
+<summary>python (79)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0001 | [Two Sum](0001-two-sum/README.md) | Easy |
+| 0002 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium |
 | 0011 | [Container With Most Water](0011-container-with-most-water/README.md) | Medium |
 | 0014 | [Longest Common Prefix](0014-longest-common-prefix/README.md) | Easy |
 | 0015 | [3Sum](0015-3sum/README.md) | Medium |
@@ -924,6 +930,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0002 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium | 2027-01-01 |
 | 0019 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium | 2026-12-26 |
 | 0143 | [Reorder List](0143-reorder-list/README.md) | Medium | 2026-12-26 |
 | 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium | 2026-12-08 |
@@ -938,4 +945,3 @@
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | 2026-12-01 |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | 2026-12-01 |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-11-23 |
-| 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-11-23 |
