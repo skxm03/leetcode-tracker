@@ -15,11 +15,11 @@
   ],
   "companyTags": [],
   "language": "python",
-  "runtime": "137 ms",
-  "memory": "20.7 MB",
-  "submissionId": "2229714109",
-  "acceptedAt": "2027-01-01T18:07:51.476Z",
-  "updatedAt": "2027-01-01T18:07:52.390Z",
+  "runtime": "36 ms",
+  "memory": "20.8 MB",
+  "submissionId": "2229716963",
+  "acceptedAt": "2027-01-01T18:10:55.843Z",
+  "updatedAt": "2027-01-01T18:10:56.889Z",
   "url": "https://leetcode.com/problems/find-the-duplicate-number/",
-  "version": 1
+  "version": 2
 }
