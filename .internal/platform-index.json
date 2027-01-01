@@ -78,6 +78,7 @@
     "leetcode/0090-subsets-ii",
     "leetcode/0143-reorder-list",
     "leetcode/0019-remove-nth-node-from-end-of-list",
-    "leetcode/0002-add-two-numbers"
+    "leetcode/0002-add-two-numbers",
+    "leetcode/0287-find-the-duplicate-number"
   ]
 }

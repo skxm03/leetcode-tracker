@@ -1,0 +1,25 @@
+{
+  "platform": "leetcode",
+  "problemId": "287",
+  "frontendId": "287",
+  "title": "Find the Duplicate Number",
+  "slug": "find-the-duplicate-number",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Two Pointers",
+    "Binary Search",
+    "Bit Manipulation",
+    "Pigeonhole Principle",
+    "Floyd's Cycle Finding Algorithm"
+  ],
+  "companyTags": [],
+  "language": "python",
+  "runtime": "137 ms",
+  "memory": "20.7 MB",
+  "submissionId": "2229714109",
+  "acceptedAt": "2027-01-01T18:07:51.476Z",
+  "updatedAt": "2027-01-01T18:07:52.390Z",
+  "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+  "version": 1
+}

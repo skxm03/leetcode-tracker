@@ -1120,5 +1120,22 @@
     ],
     "language": "python",
     "acceptedAt": "2027-01-01T18:02:00.073Z"
+  },
+  {
+    "folderId": "leetcode/0287-find-the-duplicate-number",
+    "frontendId": "287",
+    "title": "Find the Duplicate Number",
+    "slug": "find-the-duplicate-number",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Two Pointers",
+      "Binary Search",
+      "Bit Manipulation",
+      "Pigeonhole Principle",
+      "Floyd's Cycle Finding Algorithm"
+    ],
+    "language": "python",
+    "acceptedAt": "2027-01-01T18:07:51.476Z"
   }
 ]

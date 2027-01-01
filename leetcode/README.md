@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**79** problems solved — 24 Easy · 52 Medium · 3 Hard
+**80** problems solved — 24 Easy · 53 Medium · 3 Hard
 
 ## Contents
 
@@ -56,6 +56,7 @@
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium | Array, Prefix Sum |
 | 0242 | [Valid Anagram](0242-valid-anagram/README.md) | Easy | Hash Table, String, Sorting |
+| 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/README.md) | Medium | Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium | Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack |
 | 0344 | [Reverse String](0344-reverse-string/README.md) | Easy | Two Pointers, String |
@@ -125,7 +126,7 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Array, Simulation |
 
-### Medium (52)
+### Medium (53)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -154,6 +155,7 @@
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Array, Prefix Sum |
+| 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/README.md) | Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect |
@@ -193,7 +195,7 @@
 ## By Topic
 
 <details>
-<summary>Array (57)</summary>
+<summary>Array (58)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -227,6 +229,7 @@
 | 0219 | [Contains Duplicate II](0219-contains-duplicate-ii/README.md) | Easy |
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium |
+| 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
@@ -277,7 +280,7 @@
 </details>
 
 <details>
-<summary>Binary Search (11)</summary>
+<summary>Binary Search (12)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -286,6 +289,7 @@
 | 0069 | [Sqrt(x)](0069-sqrtx/README.md) | Easy |
 | 0081 | [Search in Rotated Sorted Array II](0081-search-in-rotated-sorted-array-ii/README.md) | Medium |
 | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium |
+| 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0374 | [Guess Number Higher or Lower](0374-guess-number-higher-or-lower/README.md) | Easy |
 | 0704 | [Binary Search](0704-binary-search/README.md) | Easy |
@@ -296,12 +300,13 @@
 </details>
 
 <details>
-<summary>Bit Manipulation (2)</summary>
+<summary>Bit Manipulation (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium |
 | 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium |
+| 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/README.md) | Medium |
 
 </details>
 
@@ -441,11 +446,12 @@
 </details>
 
 <details>
-<summary>Floyd's Cycle Finding Algorithm (1)</summary>
+<summary>Floyd's Cycle Finding Algorithm (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy |
+| 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/README.md) | Medium |
 
 </details>
 
@@ -635,6 +641,15 @@
 </details>
 
 <details>
+<summary>Pigeonhole Principle (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/README.md) | Medium |
+
+</details>
+
+<details>
 <summary>Prefix Sum (1)</summary>
 
 | # | Title | Difficulty |
@@ -802,7 +817,7 @@
 </details>
 
 <details>
-<summary>Two Pointers (17)</summary>
+<summary>Two Pointers (18)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -818,6 +833,7 @@
 | 0141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy |
 | 0143 | [Reorder List](0143-reorder-list/README.md) | Medium |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium |
+| 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/README.md) | Medium |
 | 0344 | [Reverse String](0344-reverse-string/README.md) | Easy |
 | 0680 | [Valid Palindrome II](0680-valid-palindrome-ii/README.md) | Easy |
 | 0881 | [Boats to Save People](0881-boats-to-save-people/README.md) | Medium |
@@ -840,7 +856,7 @@
 ## By Language
 
 <details>
-<summary>python (79)</summary>
+<summary>python (80)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -886,6 +902,7 @@
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium |
 | 0242 | [Valid Anagram](0242-valid-anagram/README.md) | Easy |
+| 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
 | 0344 | [Reverse String](0344-reverse-string/README.md) | Easy |
@@ -930,6 +947,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/README.md) | Medium | 2027-01-01 |
 | 0002 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium | 2027-01-01 |
 | 0019 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium | 2026-12-26 |
 | 0143 | [Reorder List](0143-reorder-list/README.md) | Medium | 2026-12-26 |
@@ -944,4 +962,3 @@
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-01 |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | 2026-12-01 |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | 2026-12-01 |
-| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-11-23 |
